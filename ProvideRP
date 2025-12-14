@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <title>Roleplay Provider</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #0f0f0f;
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+    a {
+      display: block;
+      background: #1f1f1f;
+      color: white;
+      text-decoration: none;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+    }
+    a:hover {
+      background: #ff0055;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Roleplay Provider</h1>
+  <p>Kvalitní RP komunita</p>
+
+  <a href="#">Discord</a>
+  <a href="#">Pravidla</a>
+  <a href="#">Whitelist</a>
+  <a href="#">Instagram</a>
+
+</body>
+</html>
